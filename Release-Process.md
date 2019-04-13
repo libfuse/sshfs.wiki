@@ -10,17 +10,17 @@
 
 Announcement email template
 ```
-To: fuse-devel@lists.sourceforge.net
-Subject: [ANNOUNCE] libfuse XXXX has been released
+To: fuse-sshfs@lists.sourceforge.net
+Subject: [ANNOUNCE] sshfs XXXX has been released
 
 Dear all,
 
-I am pleased to announce the release of libfuse XXX.
+I am pleased to announce the release of SSHFS XXX.
 
-The source code is available for download at https://github.com/libfuse/libfuse/releases.
+The source code is available for download at https://github.com/libfuse/sshfs/releases.
 
 Please report any issues on this mailing list or the GitHub issue
-tracker at https://github.com/libfuse/libfuse/issues.
+tracker at https://github.com/libfuse/sshfs/issues.
 
 From ChangeLog.rst:
 
